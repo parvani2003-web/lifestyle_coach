@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "lifestyle_coach": "./src/graphs/main_graph.py:graph"
+  },
+  "env": ".env"
+}
